@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>C++ 学习站 · 从编译到现代 C++</title>
-  <meta name="description" content="12 章 C++ 系统教程：编译原理、类型与指针、类与多态、STL 容器与算法、模板与移动语义。原生 JS 实现，部署在 Cloudflare Pages。" />
+  <meta name="description" content="一个纯前端实现的 C++ 学习站：12 章循序渐进的教程、可复制的代码示例、章节自测、本地学习进度，以及带 TOTP 双因素验证的账号登录，部署在 Cloudflare Pages。" />
   <meta name="theme-color" content="#00599c" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/style.css" />
@@ -14,7 +14,7 @@
     <button class="icon-btn" id="menuBtn" aria-label="目录">☰</button>
     <a class="brand" href="/" style="color:inherit;text-decoration:none">
       <span class="logo">C++</span>
-      <span><span id="siteTitle">C++ 学习站</span><small id="siteSub">From main() to modern C++.</small></span>
+      <span><span id="siteTitle">C++ 学习站</span><small id="siteSub">From compile to modern C++.</small></span>
     </a>
     <span class="spacer"></span>
     <div class="search-wrap">
@@ -23,6 +23,7 @@
       <div class="search-panel" id="searchPanel" hidden></div>
     </div>
     <button class="icon-btn" id="themeBtn" aria-label="切换主题">🌙 深色</button>
+    <button class="icon-btn account-btn" id="accountBtn" aria-label="登录或账户"><span class="avatar">👤</span><span class="uname">登录 / 注册</span></button>
   </header>
 
   <div class="layout">
@@ -30,6 +31,12 @@
     <main class="main"><div id="view" class="wide"></div></main>
   </div>
 
+  <div class="auth-mask" id="authMask" role="dialog" aria-modal="true" aria-label="账号与双因素验证">
+    <div class="auth-modal" id="authModal"></div>
+  </div>
+
+  <script src="/qrcode.min.js"></script>
+  <script type="module" src="/auth.js"></script>
   <script type="module" src="/app.js"></script>
   <noscript><p style="padding:24px">本站需要开启 JavaScript。</p></noscript>
 </body>
