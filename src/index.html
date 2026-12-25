@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>C++ 学习站 · 从编译到现代 C++</title>
+  <meta name="description" content="12 章 C++ 系统教程：编译原理、类型与指针、类与多态、STL 容器与算法、模板与移动语义。原生 JS 实现，部署在 Cloudflare Pages。" />
+  <meta name="theme-color" content="#00599c" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="目录">☰</button>
+    <a class="brand" href="/" style="color:inherit;text-decoration:none">
+      <span class="logo">C++</span>
+      <span><span id="siteTitle">C++ 学习站</span><small id="siteSub">From main() to modern C++.</small></span>
+    </a>
+    <span class="spacer"></span>
+    <div class="search-wrap">
+      <span class="ico">🔍</span>
+      <input id="search" type="search" placeholder="搜索章节 / 关键词（按 / 聚焦）" autocomplete="off" />
+      <div class="search-panel" id="searchPanel" hidden></div>
+    </div>
+    <button class="icon-btn" id="themeBtn" aria-label="切换主题">🌙 深色</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main"><div id="view" class="wide"></div></main>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+  <noscript><p style="padding:24px">本站需要开启 JavaScript。</p></noscript>
+</body>
+</html>
